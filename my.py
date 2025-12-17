@@ -34,7 +34,7 @@ def display_students():
         print("القائمة فاضية.")
 
 # القائمة الرئيسية
-while True:
+while True
     print("\n1- إضافة طالب")
     print("2- حذف طالب")
     print("3- البحث عن طالب")
